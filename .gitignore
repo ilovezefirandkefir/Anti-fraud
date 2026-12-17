@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+vosk-model*/
+*.wav
+Fraud/
+Not_Fraud/
+submission.csv
+report.csv
